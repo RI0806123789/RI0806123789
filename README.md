@@ -64,5 +64,6 @@
 
 <p align="center">
   📍 Ishikawa, Japan<br />
+  🔗 <a href="https://github.com/RI0806123789">GitHub</a> · <a href="https://x.com/ito_0806">X</a> · <a href="https://www.youtube.com/channel/UCxdNU2CrhEz0LvRePMYrwjw">YouTube</a><br />
   お気軽にフォローや Star をどうぞ！🌟
 </p>
