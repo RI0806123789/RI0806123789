@@ -22,7 +22,7 @@
 
 <div>
   <!-- GitHub 総合ステータスカード (枠なし・白背景・黒文字仕様)。github-readme-stats の公開インスタンスが停止したため、認証付き GitHub API から集計した自作 SVG -->
-  <img src="./assets/github-stats.svg?v=2" alt="GitHub Stats: 非公開リポジトリ分を含む Commits・PRs・Issues・Contributed to と、公開リポジトリの Stars・Rank" width="48%" />
+  <img src="./assets/github-stats.svg?v=3" alt="GitHub Stats: 非公開リポジトリ分を含む Commits・PRs・Issues・Contributed to と、公開リポジトリの Stars・Rank" width="48%" />
   <!-- GitHub Streak 継続日数カード (枠なし・白背景・黒文字仕様) -->
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=RI0806123789&background=ffffff&stroke=e1e4e8&ring=000000&fire=000000&currStreakNum=000000&sideNums=000000&currStreakLabel=000000&sideLabels=333333&dates=555555&hide_border=true&v=3" alt="GitHub Streak" width="48%" />
 </div>
@@ -31,10 +31,10 @@
 
 <div>
   <!-- 主要2リポジトリの直近各100コミット（自動・共同作業を含む）の時間帯別割合、日本時間 -->
-  <img src="./assets/productive-time.svg" alt="Productive Time: Persona Agent for Discord と DriveRL の直近各100コミットを日本時間で集計" width="48%" />
+  <img src="./assets/productive-time.svg?v=2" alt="Productive Time: Persona Agent for Discord と DriveRL の直近各100コミットを日本時間で集計" width="48%" />
   <!-- アニメーション付き黒丸シークバー (AIモデル使用実績・トークン統計) -->
   <!-- 相対パス ./assets/ およびローカル直下 ./ 双方に対応 -->
-  <img src="./assets/ai-models-usage.svg?v=4" alt="AI Models Token Activity with Animated Black Dots" width="48%" />
+  <img src="./assets/ai-models-usage.svg?v=5" alt="AI Models Token Activity with Animated Black Dots" width="48%" />
 </div>
 
 <br />
