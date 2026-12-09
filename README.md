@@ -14,7 +14,7 @@
 
 #### Environment
 
-<img src="https://img.shields.io/badge/Neovim-57A143?style=for-the-badge" /> <img src="https://img.shields.io/badge/WezTerm-4E49EE?style=for-the-badge" /> <img src="https://img.shields.io/badge/Starship-DD0B78?style=for-the-badge" /> <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge" /> <img src="https://img.shields.io/badge/Antigravity_CLI-3186FF?style=for-the-badge" /> <img src="https://img.shields.io/badge/Codex-3941FF?style=for-the-badge" />  <img src="https://img.shields.io/badge/herdr-303438?style=for-the-badge" alt="herdr" /> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge" /> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Neovim-57A143?style=for-the-badge" /> <img src="https://img.shields.io/badge/WezTerm-4E49EE?style=for-the-badge" /> <img src="https://img.shields.io/badge/Starship-DD0B78?style=for-the-badge" /> <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge" /> <img src="https://img.shields.io/badge/Antigravity_CLI-3186FF?style=for-the-badge" /> <img src="https://img.shields.io/badge/Codex-3941FF?style=for-the-badge" />  <img src="https://img.shields.io/badge/herdr-303438?style=for-the-badge" alt="herdr" /> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge" /> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge" /> <img src="https://img.shields.io/badge/Muse-0467DF?style=for-the-badge" />
 
 ---
 
