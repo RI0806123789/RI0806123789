@@ -30,8 +30,8 @@
 <br />
 
 <div>
-  <!-- 主要2リポジトリの直近各100コミット（自動・共同作業を含む）の時間帯別割合、日本時間 -->
-  <img src="./assets/productive-time.svg?v=4" alt="Productive Time: Persona Agent for Discord と DriveRL の直近各100コミットを日本時間で集計" width="48%" />
+  <!-- 自分の全リポジトリ（非公開を含む）の全期間のコミット（自分が作者のもの）の時間帯別割合、日本時間 -->
+  <img src="./assets/productive-time.svg?v=5" alt="Productive Time: 自分の全リポジトリの全期間のコミットを日本時間で集計" width="48%" />
   <!-- アニメーション付き黒丸シークバー (AIモデル使用実績・トークン統計) -->
   <!-- 相対パス ./assets/ およびローカル直下 ./ 双方に対応 -->
   <img src="./assets/ai-models-usage.svg?v=8" alt="AI Models Token Activity with Animated Black Dots" width="48%" />
