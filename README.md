@@ -2,10 +2,10 @@
 
 ### Dev Activity
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-count-dark.svg"><img src="./assets/h-count-light.svg" alt="GitHub Stats: Rank B+, 662 commits in the past year, 708 PRs, 899 issues, 87-day streak"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-count-dark.svg?v=2"><img src="./assets/h-count-light.svg?v=2" alt="GitHub Stats: Rank B+, 664 commits in the past year, 709 PRs, 901 issues, 87-day streak"></picture>
 
 <p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h1-time-dark.svg"><img src="./assets/h1-time-light.svg" alt="Commit hours (JST): 00–06 9.7%, 06–12 39.6%, 12–18 28.6%, 18–24 22.2%" width="418"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h1-time-dark.svg?v=2"><img src="./assets/h1-time-light.svg?v=2" alt="Commit hours (JST): 00–06 9.7%, 06–12 39.6%, 12–18 28.5%, 18–24 22.2%" width="418"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h1-ai-dark.svg"><img src="./assets/h1-ai-light.svg" alt="AI model usage, 12.85B tokens total: Opus 5.62B, Sonnet 3.67B, GPT 1.82B, Gemini 1.55B, Fable 18.0M" width="418"></picture>
 </p>
 
