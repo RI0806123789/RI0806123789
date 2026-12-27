@@ -2,7 +2,7 @@
 
 ### Dev Activity
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-count-dark.svg?v=6"><img src="./assets/h-count-light.svg?v=6" alt="GitHub Stats: Rank B+, 668 commits in the past year, 798 PRs, 1230 issues, 92-day streak"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-count-dark.svg?v=7"><img src="./assets/h-count-light.svg?v=7" alt="GitHub Stats: Rank B+, 1902 commits in the past year, 799 PRs, 1230 issues, 92-day streak"></picture>
 
 <p>
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h1-time-dark.svg?v=6"><img src="./assets/h1-time-light.svg?v=6" alt="Commit hours (JST): 00–06 11.2%, 06–12 37.7%, 12–18 29.0%, 18–24 22.1%" width="418"></picture>
