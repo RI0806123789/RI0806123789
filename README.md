@@ -20,6 +20,9 @@
 - **[Persona Agent for Discord](https://github.com/RI0806123789/Persona-Agent-for-Discord)**<br>
   ペルソナになりきったテキスト・音声会話、長期記憶、自律行動、サブエージェントに対応する Discord ボット。<br>
   `Python` `Gemini API`
+- **[PageViz](https://github.com/RI0806123789/PageViz)**<br>
+  閲覧中のウェブページを Gemini API で図・表中心の表示に変換する Chrome 拡張機能。長い記事の全体像をすばやくつかめて、いつでも元のページに戻せる。<br>
+  `TypeScript` `React` `Gemini API`
 - **[dotfiles](https://github.com/RI0806123789/dotfiles)**<br>
   Neovim・WezTerm・Starship・PowerShell の環境設定。<br>
   `Lua` `PowerShell`
