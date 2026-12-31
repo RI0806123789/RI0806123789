@@ -2,11 +2,11 @@
 
 ### Dev Activity
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-count-dark.svg?v=8"><img src="./assets/h-count-light.svg?v=8" alt="GitHub Stats: Rank B+, 2006 commits in the past year, 843 PRs, 1329 issues, 95-day streak"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-count-dark.svg?v=9"><img src="./assets/h-count-light.svg?v=9" alt="GitHub Stats: Rank B+, 2185 commits in the past year, 850 PRs, 1335 issues, 96-day streak"></picture>
 
 <p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h1-time-dark.svg?v=7"><img src="./assets/h1-time-light.svg?v=7" alt="Commit hours (JST): 00–06 10.5%, 06–12 37.3%, 12–18 30.1%, 18–24 22.1%" width="418"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h1-ai-dark.svg?v=6"><img src="./assets/h1-ai-light.svg?v=6" alt="AI model usage, 13.90B tokens total: Opus 5.85B, Sonnet 4.22B, GPT 1.83B, Gemini 1.80B, Fable 18.0M" width="418"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h1-time-dark.svg?v=8"><img src="./assets/h1-time-light.svg?v=8" alt="Commit hours (JST): 00–06 10.6%, 06–12 37.0%, 12–18 29.8%, 18–24 22.6%" width="418"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h1-ai-dark.svg?v=7"><img src="./assets/h1-ai-light.svg?v=7" alt="AI model usage, 13.95B tokens total: Opus 5.85B, Sonnet 4.23B, GPT 1.85B, Gemini 1.81B, Fable 18.0M" width="418"></picture>
 </p>
 
 ### Projects
